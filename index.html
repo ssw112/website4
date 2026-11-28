@@ -152,14 +152,13 @@
       <div><p class="label">05 — Спільнота</p></div>
       <div class="r"><h2>Українська<br>Валенсія</h2></div>
     </div>
-    <p class="lead clead rv">Ви переїжджаєте в нове місто, але не в порожнечу. У Валенсії велика українська спільнота: тут говорять вашою мовою, ведуть бізнес, зустрічаються й допомагають один одному</p>
+    <p class="lead clead rv">Валенсія — іспанське місто з українським серцем: тут говорять нашою мовою, ведуть бізнес, зустрічаються й допомагають один одному</p>
     <ul class="shots rv" id="club-photos"></ul>
     <div class="cols2 rv">
       <div>
         <p class="label">Active Club</p>
         <h3>Клуб, який збирає своїх</h3>
         <p>Андрій заснував Active Club, щоб українці Валенсії мали де грати, спілкуватися й знайомитись</p>
-        <ul class="tags" id="club-tags"></ul>
       </div>
       <div>
         <p class="label">Бізнеси та спільноти</p>
@@ -221,8 +220,6 @@
     { n: "10,9 млн", t: "пасажирів аеропорту Валенсії за січень–жовтень 2026" }
   ];
   var STATS_SRC = "Джерела: Colegio de Registradores, статистика за II квартал 2026 (зареєстровані ціни та частка іноземних покупців у Comunitat Valenciana); AENA, жовтень 2026.";
-  // Active Club activities. Andrii edits this list.
-  var CLUB = ["Футбол", "Покер", "Спільні зустрічі"];
   // Community photos: files next to index.html, 4:3. Empty slots show the mark. Always 3 tiles.
   var CLUB_PHOTOS = ["", "", ""];
   // Ukrainian businesses and communities: { name: "...", what: "ресторан, Русафа", url: "https://..." }
@@ -267,8 +264,6 @@
   })();
   // club tags
   (function(){
-    var ul = document.getElementById("club-tags");
-    CLUB.forEach(function(t){ var li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
     var ph = document.getElementById("club-photos");
     CLUB_PHOTOS.forEach(function(f){
       var li = document.createElement("li"); li.innerHTML = '<svg aria-hidden="true"><use href="mark.svg#m"/></svg>';
